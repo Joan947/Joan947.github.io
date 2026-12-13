@@ -16,7 +16,7 @@
   };
   const recent = document.querySelector('[data-recent-news]');
   if (recent) {
-    recent.replaceChildren(...posts.slice(0, 3).map(post => {
+    recent.replaceChildren(...posts.filter(post => post.featured).map(post => {
       const card = create('div', 'pub-card news-card');
       const copy = create('div', 'pub-copy');
       const heading = create('h3');
@@ -26,6 +26,17 @@
       link.style.color = 'inherit';
       heading.append(link);
       copy.append(heading, create('p', '', post.summary || post.text));
+      if (post.id === 'cia-counting') {
+        const resources = create('div', 'pub-links');
+        for (const resource of post.links) {
+          const resourceLink = create('a', 'pub-link', resource.label);
+          resourceLink.href = resource.url;
+          resourceLink.target = '_blank';
+          resourceLink.rel = 'noreferrer';
+          resources.append(resourceLink);
+        }
+        copy.append(resources);
+      }
       card.append(copy);
       return card;
     }));

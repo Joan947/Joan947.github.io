@@ -38,16 +38,31 @@
         <a class="back-link" href="research.html">← Work</a>
         <div class="section-heading"><h1 class="page-heading">Research</h1></div>
         <div class="research-papers">
-          <article id="idtcount" class="research-paper card">
-            <a class="paper-image" href="../images/project/architecture_idtcount.png" target="_blank" rel="noreferrer" aria-label="View IDTCount: Counting Every Instance Once in Open Vocabulary Video Counting illustration full size"><img src="../images/project/architecture_idtcount.png" alt="IDTCount: Counting Every Instance Once in Open Vocabulary Video Counting — research illustration" loading="lazy" /></a>
+          <article id="cia" class="research-paper card">
+            <a class="paper-image" href="../images/project/architecture_cia.png" target="_blank" rel="noreferrer" aria-label="View CIA architecture full size"><img src="../images/project/architecture_cia.png" alt="CIA video counting architecture diagram" loading="lazy" /></a>
             <div class="paper-copy">
-              <h2>IDTCount: Counting Every Instance Once in Open Vocabulary Video Counting</h2>
+              <h2>Consistent Identity Association for Open-Vocabulary Counting in Videos</h2>
               <p class="paper-authors">Joana Konadu Owusu, Shivanand Venkanna Sheshappanavar</p>
-              <p class="paper-venue">WACV 2027 · Under review</p>
-              <p>Integrates a learned re-identification module and an association mechanism into SAM3’s video tracking loop. A projection head trained with supervised contrastive learning learns compact identity representations to help count each instance once.</p>
+              <p class="paper-venue">arXiv preprint · 2026</p>
+              <p>CIA separates identity association from counting. It distinguishes new objects from returning objects and duplicate detections, keeping video counts consistent across frames. The paper also introduces a benchmark of 951 videos and 1,639 queries.</p>
               <div class="pub-links">
-                <a href="https://openreview.net/pdf?id=FNnVIBdmQP" class="pub-link" target="_blank" rel="noreferrer">Paper</a>
-                <a href="https://github.com/Joan947/OVAC" class="pub-link" target="_blank" rel="noreferrer">Code</a>
+                <a href="https://arxiv.org/abs/2611.35140" class="pub-link" target="_blank" rel="noreferrer">Paper</a>
+                <a href="https://joan947.github.io/CIA/" class="pub-link" target="_blank" rel="noreferrer">Website</a>
+                <a href="https://github.com/Joan947/CIA" class="pub-link" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </div>
+          </article>
+          <article id="idtcount" class="research-paper card">
+            <a class="paper-image" href="../images/project/architecture_idtcount.png" target="_blank" rel="noreferrer" aria-label="View IDTCount architecture full size"><img src="../images/project/architecture_idtcount.png" alt="IDTCount video counting architecture diagram" loading="lazy" /></a>
+            <div class="paper-copy">
+              <h2>IDTCount: Counting Every Instance in Open Vocabulary Video Counting</h2>
+              <p class="paper-authors">Joana Konadu Owusu, Shivanand Venkanna Sheshappanavar</p>
+              <p class="paper-venue">Under review</p>
+              <p>IDTCount builds persistent object identities on a frozen SAM3 model. It recovers lost identities and consolidates trajectories to reduce double counts as objects move through video.</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2611.35164" class="pub-link" target="_blank" rel="noreferrer">Paper</a>
+                <a href="https://joan947.github.io/IDTCount/" class="pub-link" target="_blank" rel="noreferrer">Website</a>
+                <a href="https://github.com/Joan947/IDTCount" class="pub-link" target="_blank" rel="noreferrer">Code</a>
               </div>
             </div>
           </article>

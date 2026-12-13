@@ -2,19 +2,19 @@
 // Categories: research, trip, conference, personal. Undated posts appear last.
 window.blogPosts = [
   {
-    id: 'cia-counting', date: '2026-11', dateLabel: 'November 2026', category: 'research',
+    id: 'cia-counting', date: '2026-11', dateLabel: 'November 2026', category: 'research', featured: true,
     title: 'Consistent Identity Association for Open-Vocabulary Counting in Videos',
-    image: 'images/project/architecture_idtcount.png', alt: 'Video counting and identity association architecture', contain: true,
-    summary: 'Our CIA work on consistent identity association for open-vocabulary video counting is available on arXiv. Explore the paper and project website.',
-    text: 'Consistent Identity Association (CIA) studies how to maintain object identity when counting open-vocabulary targets in video. The preprint and project code are available below.',
-    links: [{ label: 'Read on arXiv', url: 'https://arxiv.org/abs/2611.35140' }, { label: 'Project website', url: 'https://github.com/Joan947/CIA' }]
+    image: 'images/project/architecture_cia.png', alt: 'CIA video counting architecture diagram', contain: true,
+    summary: 'CIA keeps track of object identities across video frames to prevent returning objects from being counted twice. The paper also introduces a video counting benchmark with 951 videos and 1,639 queries.',
+    text: 'Consistent Identity Association (CIA) separates identity association from the counting model. It identifies whether an object is new, returning, or a duplicate so open-vocabulary video counts remain consistent across frames. The paper also introduces a video counting benchmark with 951 videos and 1,639 queries.',
+    links: [{ label: 'arXiv', url: 'https://arxiv.org/abs/2611.35140' }, { label: 'Website', url: 'https://joan947.github.io/CIA/' }, { label: 'Code', url: 'https://github.com/Joan947/CIA' }]
   },
   {
     id: 'idtcount-preprint', date: '2026-11', dateLabel: 'November 2026', category: 'research',
     title: 'IDTCount is Available on arXiv',
     image: 'images/project/architecture_idtcount.png', alt: 'IDTCount architecture diagram', contain: true,
-    text: 'IDTCount: Counting Every Instance Once in Open Vocabulary Video Counting is available as an arXiv preprint. The work addresses repeated counts across video frames by tracking instance identities. Read the paper or explore the project code.',
-    links: [{ label: 'Read on arXiv', url: 'https://arxiv.org/abs/2611.35164' }, { label: 'Project website', url: 'https://github.com/Joan947/IDTCount' }]
+    text: 'IDTCount: Counting Every Instance in Open Vocabulary Video Counting builds persistent object identities on a frozen SAM3 model. It recovers lost identities and verifies trajectories to reduce repeated counts across video frames.',
+    links: [{ label: 'arXiv', url: 'https://arxiv.org/abs/2611.35164' }, { label: 'Website', url: 'https://joan947.github.io/IDTCount/' }, { label: 'Code', url: 'https://github.com/Joan947/IDTCount' }]
   },
   {
     summary: 'On August 31, 2026, I presented a lightning talk at the Mountain West AI & HPC Summit, sharing my research on object counting across modalities with the artificial intelligence and high-performance computing community.',
@@ -34,7 +34,7 @@ window.blogPosts = [
   },
   {
     summary: 'From June 2–7, 2026, I attended CVPR in Denver, Colorado, and presented SAM3Count at the Women in Computer Vision (WiCV) Workshop while learning about recent trends in Computer Vision.',
-    id: 'cvpr-2026', date: '2026-06-07', dateLabel: 'June 2–7, 2026', category: 'conference',
+    id: 'cvpr-2026', date: '2026-06-07', dateLabel: 'June 2–7, 2026', category: 'conference', featured: true,
     title: 'Attended CVPR 2026 in Denver 📸',
     image: 'images/gallery/Conferences/cvpr_conference.jpg', alt: 'Joana with a fellow attendee beside the CVPR sign',
     text: 'From June 2–7, 2026, I attended CVPR in Denver, Colorado, and presented SAM3Count at the Women in Computer Vision (WiCV) Workshop. The work explores zero-shot open-vocabulary counting in images and videos, including challenging cases involving occlusion and fragmentation.',
