@@ -18,7 +18,7 @@ window.blogPosts = [
   },
   {
     summary: 'On August 31, 2026, I presented a lightning talk at the Mountain West AI & HPC Summit, sharing my research on object counting across modalities with the artificial intelligence and high-performance computing community.',
-    id: 'mountain-west-ai-hpc', date: '2026-08-31', dateLabel: 'August 31, 2026', category: 'conference',
+    id: 'mountain-west-ai-hpc', date: '2026-08-31', dateLabel: 'August 31, 2026', category: 'conference', featured: true,
     title: 'Lightning Talk at the Mountain West AI & HPC Summit ⚡',
     image: 'images/gallery/Presentations%20and%20Talks/ai_lightning_tLK.PNG', alt: 'Joana presenting an AI lightning talk',
     text: 'On August 31, 2026, I presented a lightning talk at the Mountain West AI & HPC Summit, sharing my research with the artificial intelligence and high-performance computing community. It was an opportunity to bring my work in computer vision into a broader conversation about AI and computing.',
