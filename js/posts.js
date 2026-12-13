@@ -2,6 +2,21 @@
 // Categories: research, trip, conference, personal. Undated posts appear last.
 window.blogPosts = [
   {
+    id: 'cia-counting', date: '2026-11', dateLabel: 'November 2026', category: 'research',
+    title: 'Consistent Identity Association for Open-Vocabulary Counting in Videos',
+    image: 'images/project/architecture_idtcount.png', alt: 'Video counting and identity association architecture', contain: true,
+    summary: 'Our CIA work on consistent identity association for open-vocabulary video counting is available on arXiv. Explore the paper and project website.',
+    text: 'Consistent Identity Association (CIA) studies how to maintain object identity when counting open-vocabulary targets in video. The preprint and project code are available below.',
+    links: [{ label: 'Read on arXiv', url: 'https://arxiv.org/abs/2611.35140' }, { label: 'Project website', url: 'https://github.com/Joan947/CIA' }]
+  },
+  {
+    id: 'idtcount-preprint', date: '2026-11', dateLabel: 'November 2026', category: 'research',
+    title: 'IDTCount is Available on arXiv',
+    image: 'images/project/architecture_idtcount.png', alt: 'IDTCount architecture diagram', contain: true,
+    text: 'IDTCount: Counting Every Instance Once in Open Vocabulary Video Counting is available as an arXiv preprint. The work addresses repeated counts across video frames by tracking instance identities. Read the paper or explore the project code.',
+    links: [{ label: 'Read on arXiv', url: 'https://arxiv.org/abs/2611.35164' }, { label: 'Project website', url: 'https://github.com/Joan947/IDTCount' }]
+  },
+  {
     summary: 'On August 31, 2026, I presented a lightning talk at the Mountain West AI & HPC Summit, sharing my research on object counting across modalities with the artificial intelligence and high-performance computing community.',
     id: 'mountain-west-ai-hpc', date: '2026-08-31', dateLabel: 'August 31, 2026', category: 'conference',
     title: 'Lightning Talk at the Mountain West AI & HPC Summit ⚡',

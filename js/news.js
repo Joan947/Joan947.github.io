@@ -53,10 +53,10 @@
     if (post.date) date.dateTime = post.date;
     meta.append(tag, date);
     body.append(meta, create('h2', '', post.title), create('p', '', post.text));
-    if (post.link) {
-      const external = /^https?:/.test(post.link);
-      const link = create('a', 'blog-link', post.linkLabel + (external ? ' ↗' : ' →'));
-      link.href = resolve(post.link);
+    for (const resource of post.links || (post.link ? [{ label: post.linkLabel, url: post.link }] : [])) {
+      const external = /^https?:/.test(resource.url);
+      const link = create('a', 'blog-link', resource.label + (external ? ' ↗' : ' →'));
+      link.href = resolve(resource.url);
       if (external) {
         link.target = '_blank';
         link.rel = 'noreferrer';
